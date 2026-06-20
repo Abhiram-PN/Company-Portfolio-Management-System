@@ -39,5 +39,9 @@ A full-stack web application developed using React.js, Node.js, Express.js, and 
 * npm install
 * npm run dev
 
+## Sreenshort
+<img width="1918" height="1092" alt="image" src="https://github.com/user-attachments/assets/14aece0e-ce27-4984-9ce3-3ad3bb0a1bf3" />
+
+
 ## Author
 Abhiram P N
